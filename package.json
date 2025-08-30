@@ -1,0 +1,25 @@
+{
+  "name": "webRTC-sample",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "pnpm run --parallel dev",
+    "dev:client": "pnpm --filter web-client dev",
+    "dev:server": "pnpm --filter webrtc-server dev",
+    "build": "pnpm run --recursive build",
+    "build:client": "pnpm --filter web-client build",
+    "build:server": "pnpm --filter webrtc-server build",
+    "start:server": "pnpm --filter webrtc-server start",
+    "check": "pnpm run --recursive check",
+    "format": "pnpm run --recursive format",
+    "install:all": "pnpm install"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.2.2",
+    "typescript": "5.9.2"
+  },
+  "keywords": [],
+  "author": "@mpnri",
+  "license": "ISC",
+  "packageManager": "pnpm@10.12.4"
+}
